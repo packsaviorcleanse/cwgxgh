@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+apiVersion: 1
+providers:
+  - name: hnyzon
+    folder: Hnyzon
+    type: file
+    disableDeletion: true
+    options:
+      path: /var/lib/grafana/dashboards
